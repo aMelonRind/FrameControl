@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "frame_control",
+  "version": "${version}",
+  "name": "FrameControl",
+  "description": "A minecraft mod that can customize to any render size, without affecting window size.",
+  "authors": [],
+  "contact": {},
+  "license": "MIT",
+  "icon": "assets/frame_control/icon.png",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "io.github.amelonrind.framecontrol.client.FrameControlClient"
+    ],
+    "main": [
+      "io.github.amelonrind.framecontrol.FrameControl"
+    ],
+    "modmenu": [
+      "io.github.amelonrind.framecontrol.config.ModMenuApiImpl"
+    ]
+  },
+  "mixins": [
+    "frame_control.mixins.json",
+    {
+      "config": "frame_control.client.mixins.json",
+      "environment": "client"
+    }
+  ],
+  "depends": {
+    "fabricloader": ">=${loader_version}",
+    "fabric-api": "*",
+    "minecraft": "${minecraft_version}"
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "frameControl.config.title": "Frame Control Config",
+
+  "frameControl.config.entry.enabled": "Enabled",
+  "frameControl.config.entry.widthScale": "Width Scale",
+  "frameControl.config.entry.heightScale": "Height Scale"
+}
